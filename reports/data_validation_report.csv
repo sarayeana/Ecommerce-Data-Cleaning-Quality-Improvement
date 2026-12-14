@@ -1,0 +1,177 @@
+﻿Dataset_Row,Order_ID,Column,Original_Value,Issue,Recommended_Action
+22,ORD20437,Order_Date,,Missing required value,Review and obtain the correct value
+24,ORD20584,Order_Date,,Missing required value,Review and obtain the correct value
+27,ORD20535,Product,,Missing required value,Review and obtain the correct value
+32,ORD20355,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+42,ORD20543,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+47,ORD20452,Discount_Rate,,Missing required value,Review and obtain the correct value
+71,ORD20380,Order_Date,,Missing required value,Review and obtain the correct value
+95,ORD20411,Order_Date,,Missing required value,Review and obtain the correct value
+95,ORD20411,Quantity,,Missing required value,Review and obtain the correct value
+124,ORD20510,Order_Total_USD,,Missing required value,Review and obtain the correct value
+130,ORD20403,Order_Total_USD,,Missing required value,Review and obtain the correct value
+132,ORD20028,Order_Date,,Missing required value,Review and obtain the correct value
+138,ORD20346,Order_Total_USD,,Missing required value,Review and obtain the correct value
+147,ORD20092,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+150,ORD20077,Discount_Rate,,Missing required value,Review and obtain the correct value
+154,ORD20454,Order_Total_USD,,Missing required value,Review and obtain the correct value
+175,ORD20562,Product,,Missing required value,Review and obtain the correct value
+183,ORD20122,Order_Date,,Missing required value,Review and obtain the correct value
+184,ORD20339,Order_Total_USD,,Missing required value,Review and obtain the correct value
+204,ORD20090,Order_Date,,Missing required value,Review and obtain the correct value
+210,ORD20174,Order_Date,,Missing required value,Review and obtain the correct value
+218,ORD20524,Order_Total_USD,,Missing required value,Review and obtain the correct value
+228,ORD20628,Order_Total_USD,,Missing required value,Review and obtain the correct value
+237,ORD20544,Discount_Rate,,Missing required value,Review and obtain the correct value
+237,ORD20544,Order_Total_USD,,Missing required value,Review and obtain the correct value
+253,ORD20423,Product,,Missing required value,Review and obtain the correct value
+271,ORD20368,Order_Date,,Missing required value,Review and obtain the correct value
+273,ORD20550,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+289,ORD20400,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+305,ORD20476,Discount_Rate,,Missing required value,Review and obtain the correct value
+311,ORD20116,Order_Date,,Missing required value,Review and obtain the correct value
+345,ORD20260,Order_Date,,Missing required value,Review and obtain the correct value
+348,ORD20619,Discount_Rate,,Missing required value,Review and obtain the correct value
+356,ORD20319,Order_Date,,Missing required value,Review and obtain the correct value
+362,ORD20104,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+363,ORD20032,Discount_Rate,,Missing required value,Review and obtain the correct value
+367,ORD20520,Discount_Rate,,Missing required value,Review and obtain the correct value
+374,ORD20421,Discount_Rate,,Missing required value,Review and obtain the correct value
+415,ORD20066,Discount_Rate,,Missing required value,Review and obtain the correct value
+416,ORD20428,Order_Date,,Missing required value,Review and obtain the correct value
+418,ORD20201,Order_Date,,Missing required value,Review and obtain the correct value
+418,ORD20201,Discount_Rate,,Missing required value,Review and obtain the correct value
+425,ORD20538,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+430,ORD20101,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+431,ORD20413,Order_Total_USD,,Missing required value,Review and obtain the correct value
+443,ORD20117,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+443,ORD20117,Order_Total_USD,,Missing required value,Review and obtain the correct value
+456,ORD20561,Order_Date,,Missing required value,Review and obtain the correct value
+456,ORD20561,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+460,ORD20629,Discount_Rate,,Missing required value,Review and obtain the correct value
+472,ORD20512,Discount_Rate,,Missing required value,Review and obtain the correct value
+477,ORD20638,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+497,ORD20564,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+523,ORD20597,Unit_Price_USD,,Missing required value,Review and obtain the correct value
+528,ORD20374,Order_Date,,Missing required value,Review and obtain the correct value
+538,ORD20002,Discount_Rate,,Missing required value,Review and obtain the correct value
+569,ORD20487,Order_Date,,Missing required value,Review and obtain the correct value
+571,ORD20187,Order_Date,,Missing required value,Review and obtain the correct value
+578,ORD20280,Order_Date,,Missing required value,Review and obtain the correct value
+632,ORD20378,Discount_Rate,,Missing required value,Review and obtain the correct value
+650,ORD20325,Product,,Missing required value,Review and obtain the correct value
+652,ORD20279,Order_Date,,Missing required value,Review and obtain the correct value
+46,ORD20034,Order_ID,ORD20034,Repeated Order_ID,Review transaction details; do not automatically delete
+65,ORD20034,Order_ID,ORD20034,Repeated Order_ID,Review transaction details; do not automatically delete
+163,ORD20036,Order_ID,ORD20036,Repeated Order_ID,Review transaction details; do not automatically delete
+177,ORD20035,Order_ID,ORD20035,Repeated Order_ID,Review transaction details; do not automatically delete
+206,ORD20037,Order_ID,ORD20037,Repeated Order_ID,Review transaction details; do not automatically delete
+236,ORD20035,Order_ID,ORD20035,Repeated Order_ID,Review transaction details; do not automatically delete
+361,ORD20031,Order_ID,ORD20031,Repeated Order_ID,Review transaction details; do not automatically delete
+363,ORD20032,Order_ID,ORD20032,Repeated Order_ID,Review transaction details; do not automatically delete
+391,ORD20033,Order_ID,ORD20033,Repeated Order_ID,Review transaction details; do not automatically delete
+583,ORD20036,Order_ID,ORD20036,Repeated Order_ID,Review transaction details; do not automatically delete
+613,ORD20037,Order_ID,ORD20037,Repeated Order_ID,Review transaction details; do not automatically delete
+636,ORD20033,Order_ID,ORD20033,Repeated Order_ID,Review transaction details; do not automatically delete
+641,ORD20031,Order_ID,ORD20031,Repeated Order_ID,Review transaction details; do not automatically delete
+651,ORD20032,Order_ID,ORD20032,Repeated Order_ID,Review transaction details; do not automatically delete
+56,ORD20593,Email,not-an-email,Invalid email format,Request a corrected email address
+113,ORD20285,Email,user@@mail.com,Invalid email format,Request a corrected email address
+131,ORD20095,Email,missing-at-domain.com,Invalid email format,Request a corrected email address
+148,ORD20554,Email,missing-at-domain.com,Invalid email format,Request a corrected email address
+216,ORD20385,Email,user@,Invalid email format,Request a corrected email address
+308,ORD20255,Email,user@,Invalid email format,Request a corrected email address
+396,ORD20241,Email,not-an-email,Invalid email format,Request a corrected email address
+401,ORD20288,Email,user@@mail.com,Invalid email format,Request a corrected email address
+422,ORD20150,Email,not-an-email,Invalid email format,Request a corrected email address
+432,ORD20163,Email,not-an-email,Invalid email format,Request a corrected email address
+536,ORD20271,Email,user@,Invalid email format,Request a corrected email address
+550,ORD20091,Email,not-an-email,Invalid email format,Request a corrected email address
+585,ORD20389,Email,user@@mail.com,Invalid email format,Request a corrected email address
+629,ORD20050,Email,user@@mail.com,Invalid email format,Request a corrected email address
+63,ORD20147,Phone,12345,Invalid phone format,Review and standardize phone number
+162,ORD20493,Phone,abc123,Invalid phone format,Review and standardize phone number
+172,ORD20343,Phone,880-INVALID,Invalid phone format,Review and standardize phone number
+174,ORD20471,Phone,abc123,Invalid phone format,Review and standardize phone number
+366,ORD20268,Phone,12345,Invalid phone format,Review and standardize phone number
+441,ORD20085,Phone,abc123,Invalid phone format,Review and standardize phone number
+442,ORD20296,Phone,abc123,Invalid phone format,Review and standardize phone number
+463,ORD20209,Phone,abc123,Invalid phone format,Review and standardize phone number
+601,ORD20075,Phone,abc123,Invalid phone format,Review and standardize phone number
+613,ORD20037,Phone,880-INVALID,Invalid phone format,Review and standardize phone number
+617,ORD20461,Phone,abc123,Invalid phone format,Review and standardize phone number
+648,ORD20469,Phone,880-INVALID,Invalid phone format,Review and standardize phone number
+15,ORD20311,Order_Total_USD,60.55,Order total mismatch,Expected approximately 24.22; review source values
+76,ORD20108,Order_Total_USD,88.49,Order total mismatch,Expected approximately 83.49; review source values
+84,ORD20067,Order_Total_USD,61.61,Order total mismatch,Expected approximately 51.61; review source values
+107,ORD20133,Quantity,999,Invalid quantity,Expected a whole number from 1 to 6
+107,ORD20133,Order_Total_USD,50.07,Order total mismatch,Expected approximately 16674.81; review source values
+115,ORD20297,Quantity,999,Invalid quantity,Expected a whole number from 1 to 6
+115,ORD20297,Order_Total_USD,3.09,Order total mismatch,Expected approximately 3084.41; review source values
+165,ORD20614,Discount_Rate,-0.15,Invalid discount rate,"Allowed rates: 0%, 5%, 10%, 15%, 20%"
+165,ORD20614,Order_Total_USD,48.14,Order total mismatch,Expected approximately 65.14; review source values
+195,ORD20473,Order_Total_USD,22.5,Order total mismatch,Expected approximately 0.00; review source values
+252,ORD20206,Order_Total_USD,10.6,Order total mismatch,Expected approximately 8.10; review source values
+259,ORD20443,Order_Total_USD,75,Order total mismatch,Expected approximately 0.00; review source values
+261,ORD20379,Order_Total_USD,38.49,Order total mismatch,Expected approximately 28.49; review source values
+271,ORD20368,Discount_Rate,-0.15,Invalid discount rate,"Allowed rates: 0%, 5%, 10%, 15%, 20%"
+271,ORD20368,Order_Total_USD,45.31,Order total mismatch,Expected approximately 65.14; review source values
+300,ORD20635,Order_Total_USD,31.68,Order total mismatch,Expected approximately 21.68; review source values
+320,ORD20449,Order_Total_USD,55.6,Order total mismatch,Expected approximately 45.60; review source values
+350,ORD20333,Discount_Rate,-0.15,Invalid discount rate,"Allowed rates: 0%, 5%, 10%, 15%, 20%"
+350,ORD20333,Order_Total_USD,13.81,Order total mismatch,Expected approximately 18.69; review source values
+366,ORD20268,Order_Total_USD,36.5,Order total mismatch,Expected approximately 31.50; review source values
+368,ORD20102,Order_Total_USD,93.15,Order total mismatch,Expected approximately 0.00; review source values
+372,ORD20649,Shipping_Cost_USD,-2,Negative shipping cost,Confirm shipping cost
+374,ORD20421,Quantity,0,Invalid quantity,Expected a whole number from 1 to 6
+408,ORD20172,Order_Total_USD,134.6,Order total mismatch,Expected approximately 129.60; review source values
+419,ORD20426,Order_Total_USD,161.02,Order total mismatch,Expected approximately 151.02; review source values
+461,ORD20388,Unit_Price_USD,-5,Negative unit price,Confirm the correct unit price
+461,ORD20388,Order_Total_USD,143.47,Order total mismatch,Expected approximately -28.50; review source values
+462,ORD20089,Quantity,-3,Invalid quantity,Expected a whole number from 1 to 6
+462,ORD20089,Order_Total_USD,21.6,Order total mismatch,Expected approximately -64.80; review source values
+470,ORD20220,Discount_Rate,-0.15,Invalid discount rate,"Allowed rates: 0%, 5%, 10%, 15%, 20%"
+470,ORD20220,Order_Total_USD,32.14,Order total mismatch,Expected approximately 46.20; review source values
+530,ORD20406,Unit_Price_USD,-5,Negative unit price,Confirm the correct unit price
+530,ORD20406,Order_Total_USD,13,Order total mismatch,Expected approximately -20.00; review source values
+534,ORD20128,Order_Total_USD,14.75,Order total mismatch,Expected approximately 9.75; review source values
+537,ORD20444,Order_Total_USD,70.79,Order total mismatch,Expected approximately 68.29; review source values
+546,ORD20231,Discount_Rate,-0.15,Invalid discount rate,"Allowed rates: 0%, 5%, 10%, 15%, 20%"
+546,ORD20231,Order_Total_USD,5.2,Order total mismatch,Expected approximately 7.47; review source values
+617,ORD20461,Order_Total_USD,135.88,Order total mismatch,Expected approximately 125.88; review source values
+621,ORD20623,Quantity,-3,Invalid quantity,Expected a whole number from 1 to 6
+621,ORD20623,Order_Total_USD,149.95,Order total mismatch,Expected approximately -89.97; review source values
+22,ORD20437,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+24,ORD20584,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+71,ORD20380,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+95,ORD20411,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+132,ORD20028,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+183,ORD20122,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+204,ORD20090,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+210,ORD20174,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+271,ORD20368,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+311,ORD20116,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+345,ORD20260,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+356,ORD20319,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+416,ORD20428,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+418,ORD20201,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+456,ORD20561,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+528,ORD20374,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+569,ORD20487,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+571,ORD20187,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+578,ORD20280,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+652,ORD20279,Order_Date,,Missing or unresolved date,Review date exception report and confirm original date
+61,ORD20357,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+95,ORD20411,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+177,ORD20035,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+207,ORD20358,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+222,ORD20060,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+285,ORD20043,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+313,ORD20088,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+535,ORD20058,Sales_Channel,Other??,Unresolved category value,Confirm the correct category with the data owner
+43,ORD20115,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner
+62,ORD20140,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner
+305,ORD20476,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner
+399,ORD20382,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner
+501,ORD20362,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner
+648,ORD20469,Order_Status,unknown-status,Unresolved category value,Confirm the correct category with the data owner

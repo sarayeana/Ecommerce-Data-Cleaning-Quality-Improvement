@@ -1,0 +1,21 @@
+﻿Dataset_Row,Order_ID,Original_Value,Issue,Action
+22,ORD20437,05-01-2025,Ambiguous,Left blank - requires review
+24,ORD20584,02-08-2025,Ambiguous,Left blank - requires review
+71,ORD20380,08/06/2025,Ambiguous,Left blank - requires review
+95,ORD20411,09/04/2025,Ambiguous,Left blank - requires review
+132,ORD20028,not a date,Invalid,Left blank - requires review
+183,ORD20122,07/01/2025,Ambiguous,Left blank - requires review
+204,ORD20090,03-08-2025,Ambiguous,Left blank - requires review
+210,ORD20174,2025-02-30,Invalid,Left blank - requires review
+271,ORD20368,not a date,Invalid,Left blank - requires review
+311,ORD20116,05/02/2025,Ambiguous,Left blank - requires review
+345,ORD20260,04/02/2025,Ambiguous,Left blank - requires review
+356,ORD20319,12/02/2025,Ambiguous,Left blank - requires review
+416,ORD20428,03-01-2025,Ambiguous,Left blank - requires review
+418,ORD20201,11/03/2025,Ambiguous,Left blank - requires review
+456,ORD20561,31/13/2025,Invalid,Left blank - requires review
+528,ORD20374,31/13/2025,Invalid,Left blank - requires review
+569,ORD20487,03/04/2025,Ambiguous,Left blank - requires review
+571,ORD20187,07/05/2025,Ambiguous,Left blank - requires review
+578,ORD20280,01-05-2025,Ambiguous,Left blank - requires review
+652,ORD20279,09/05/2025,Ambiguous,Left blank - requires review

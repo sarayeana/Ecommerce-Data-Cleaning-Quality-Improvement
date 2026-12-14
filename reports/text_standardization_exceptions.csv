@@ -1,0 +1,15 @@
+﻿Dataset_Row,Order_ID,Column,Original_Value,Issue,Action
+61,ORD20357,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+95,ORD20411,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+177,ORD20035,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+207,ORD20358,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+222,ORD20060,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+285,ORD20043,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+313,ORD20088,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+535,ORD20058,Sales_Channel,Other??,Unrecognized sales channel,Flagged for review; value retained
+43,ORD20115,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained
+62,ORD20140,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained
+305,ORD20476,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained
+399,ORD20382,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained
+501,ORD20362,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained
+648,ORD20469,Order_Status,unknown-status,Unrecognized order status,Flagged for review; value retained

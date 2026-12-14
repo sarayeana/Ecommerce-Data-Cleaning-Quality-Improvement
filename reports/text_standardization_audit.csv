@@ -1,0 +1,338 @@
+﻿Dataset_Row,Order_ID,Column,Original_Value,Suggested_Value,Issue
+15,ORD20311,Customer_Name,Customer 0094  ,Customer 0094,Leading or trailing whitespace
+34,ORD20214,Customer_Name,Customer 0200  ,Customer 0200,Leading or trailing whitespace
+58,ORD20514,Customer_Name,Customer 0213  ,Customer 0213,Leading or trailing whitespace
+105,ORD20054,Customer_Name,Customer 0038  ,Customer 0038,Leading or trailing whitespace
+124,ORD20510,Customer_Name,Customer 0132  ,Customer 0132,Leading or trailing whitespace
+151,ORD20591,Customer_Name,Customer 0103  ,Customer 0103,Leading or trailing whitespace
+161,ORD20013,Customer_Name,Customer 0152  ,Customer 0152,Leading or trailing whitespace
+165,ORD20614,Customer_Name,Customer 0028  ,Customer 0028,Leading or trailing whitespace
+241,ORD20456,Customer_Name,Customer 0050  ,Customer 0050,Leading or trailing whitespace
+263,ORD20372,Customer_Name,Customer 0018  ,Customer 0018,Leading or trailing whitespace
+309,ORD20134,Customer_Name,Customer 0181  ,Customer 0181,Leading or trailing whitespace
+418,ORD20201,Customer_Name,Customer 0159  ,Customer 0159,Leading or trailing whitespace
+435,ORD20528,Customer_Name,Customer 0045  ,Customer 0045,Leading or trailing whitespace
+450,ORD20557,Customer_Name,Customer 0058  ,Customer 0058,Leading or trailing whitespace
+451,ORD20555,Customer_Name,Customer 0019  ,Customer 0019,Leading or trailing whitespace
+483,ORD20141,Customer_Name,Customer 0046  ,Customer 0046,Leading or trailing whitespace
+501,ORD20362,Customer_Name,Customer 0175  ,Customer 0175,Leading or trailing whitespace
+505,ORD20435,Customer_Name,Customer 0047  ,Customer 0047,Leading or trailing whitespace
+579,ORD20207,Customer_Name,Customer 0173  ,Customer 0173,Leading or trailing whitespace
+160,ORD20351,Category,electronics ,electronics,Leading or trailing whitespace
+160,ORD20351,Category,electronics ,Electronics,Inconsistent capitalization
+196,ORD20289,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+196,ORD20289,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+254,ORD20232,Category,office ,office,Leading or trailing whitespace
+254,ORD20232,Category,office ,Office,Inconsistent capitalization
+273,ORD20550,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+273,ORD20550,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+281,ORD20109,Category,electronics ,electronics,Leading or trailing whitespace
+281,ORD20109,Category,electronics ,Electronics,Inconsistent capitalization
+306,ORD20052,Category,office ,office,Leading or trailing whitespace
+306,ORD20052,Category,office ,Office,Inconsistent capitalization
+320,ORD20449,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+320,ORD20449,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+366,ORD20268,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+366,ORD20268,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+370,ORD20433,Category,electronics ,electronics,Leading or trailing whitespace
+370,ORD20433,Category,electronics ,Electronics,Inconsistent capitalization
+391,ORD20033,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+391,ORD20033,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+402,ORD20395,Category,electronics ,electronics,Leading or trailing whitespace
+402,ORD20395,Category,electronics ,Electronics,Inconsistent capitalization
+487,ORD20419,Category,stationery ,stationery,Leading or trailing whitespace
+487,ORD20419,Category,stationery ,Stationery,Inconsistent capitalization
+522,ORD20350,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+522,ORD20350,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+559,ORD20221,Category,electronics ,electronics,Leading or trailing whitespace
+559,ORD20221,Category,electronics ,Electronics,Inconsistent capitalization
+567,ORD20405,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+567,ORD20405,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+569,ORD20487,Category,electronics ,electronics,Leading or trailing whitespace
+569,ORD20487,Category,electronics ,Electronics,Inconsistent capitalization
+592,ORD20537,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+592,ORD20537,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+625,ORD20642,Category,electronics ,electronics,Leading or trailing whitespace
+625,ORD20642,Category,electronics ,Electronics,Inconsistent capitalization
+626,ORD20436,Category,electronics ,electronics,Leading or trailing whitespace
+626,ORD20436,Category,electronics ,Electronics,Inconsistent capitalization
+634,ORD20003,Category,lifestyle ,lifestyle,Leading or trailing whitespace
+634,ORD20003,Category,lifestyle ,Lifestyle,Inconsistent capitalization
+646,ORD20042,Category,electronics ,electronics,Leading or trailing whitespace
+646,ORD20042,Category,electronics ,Electronics,Inconsistent capitalization
+20,ORD20594,City, rangpur ,rangpur,Leading or trailing whitespace
+20,ORD20594,City, rangpur ,Rangpur,Inconsistent capitalization
+29,ORD20202,City, chattogram ,chattogram,Leading or trailing whitespace
+29,ORD20202,City, chattogram ,Chattogram,Inconsistent capitalization
+69,ORD20398,City, chattogram ,chattogram,Leading or trailing whitespace
+69,ORD20398,City, chattogram ,Chattogram,Inconsistent capitalization
+97,ORD20497,City, sylhet ,sylhet,Leading or trailing whitespace
+97,ORD20497,City, sylhet ,Sylhet,Inconsistent capitalization
+128,ORD20265,City, khulna ,khulna,Leading or trailing whitespace
+128,ORD20265,City, khulna ,Khulna,Inconsistent capitalization
+143,ORD20312,City, rajshahi ,rajshahi,Leading or trailing whitespace
+143,ORD20312,City, rajshahi ,Rajshahi,Inconsistent capitalization
+184,ORD20339,City, dhaka ,dhaka,Leading or trailing whitespace
+184,ORD20339,City, dhaka ,Dhaka,Inconsistent capitalization
+194,ORD20020,City, dhaka ,dhaka,Leading or trailing whitespace
+194,ORD20020,City, dhaka ,Dhaka,Inconsistent capitalization
+229,ORD20420,City, rangpur ,rangpur,Leading or trailing whitespace
+229,ORD20420,City, rangpur ,Rangpur,Inconsistent capitalization
+250,ORD20227,City, khulna ,khulna,Leading or trailing whitespace
+250,ORD20227,City, khulna ,Khulna,Inconsistent capitalization
+254,ORD20232,City, rajshahi ,rajshahi,Leading or trailing whitespace
+254,ORD20232,City, rajshahi ,Rajshahi,Inconsistent capitalization
+269,ORD20252,City, dhaka ,dhaka,Leading or trailing whitespace
+269,ORD20252,City, dhaka ,Dhaka,Inconsistent capitalization
+283,ORD20306,City, rajshahi ,rajshahi,Leading or trailing whitespace
+283,ORD20306,City, rajshahi ,Rajshahi,Inconsistent capitalization
+333,ORD20160,City, barishal ,barishal,Leading or trailing whitespace
+333,ORD20160,City, barishal ,Barishal,Inconsistent capitalization
+338,ORD20366,City, rajshahi ,rajshahi,Leading or trailing whitespace
+338,ORD20366,City, rajshahi ,Rajshahi,Inconsistent capitalization
+343,ORD20604,City, chattogram ,chattogram,Leading or trailing whitespace
+343,ORD20604,City, chattogram ,Chattogram,Inconsistent capitalization
+406,ORD20409,City, cumilla ,cumilla,Leading or trailing whitespace
+406,ORD20409,City, cumilla ,Cumilla,Inconsistent capitalization
+416,ORD20428,City, sylhet ,sylhet,Leading or trailing whitespace
+416,ORD20428,City, sylhet ,Sylhet,Inconsistent capitalization
+489,ORD20548,City, barishal ,barishal,Leading or trailing whitespace
+489,ORD20548,City, barishal ,Barishal,Inconsistent capitalization
+516,ORD20568,City, barishal ,barishal,Leading or trailing whitespace
+516,ORD20568,City, barishal ,Barishal,Inconsistent capitalization
+526,ORD20086,City, sylhet ,sylhet,Leading or trailing whitespace
+526,ORD20086,City, sylhet ,Sylhet,Inconsistent capitalization
+534,ORD20128,City, chattogram ,chattogram,Leading or trailing whitespace
+534,ORD20128,City, chattogram ,Chattogram,Inconsistent capitalization
+546,ORD20231,City, khulna ,khulna,Leading or trailing whitespace
+546,ORD20231,City, khulna ,Khulna,Inconsistent capitalization
+578,ORD20280,City, sylhet ,sylhet,Leading or trailing whitespace
+578,ORD20280,City, sylhet ,Sylhet,Inconsistent capitalization
+593,ORD20292,City, cumilla ,cumilla,Leading or trailing whitespace
+593,ORD20292,City, cumilla ,Cumilla,Inconsistent capitalization
+600,ORD20318,City, dhaka ,dhaka,Leading or trailing whitespace
+600,ORD20318,City, dhaka ,Dhaka,Inconsistent capitalization
+619,ORD20178,City, cumilla ,cumilla,Leading or trailing whitespace
+619,ORD20178,City, cumilla ,Cumilla,Inconsistent capitalization
+652,ORD20279,City, rajshahi ,rajshahi,Leading or trailing whitespace
+652,ORD20279,City, rajshahi ,Rajshahi,Inconsistent capitalization
+50,ORD20237,Sales_Channel, Marketplace ,Marketplace,Leading or trailing whitespace
+318,ORD20479,Sales_Channel, Marketplace ,Marketplace,Leading or trailing whitespace
+330,ORD20168,Sales_Channel, Marketplace ,Marketplace,Leading or trailing whitespace
+392,ORD20119,Sales_Channel, Marketplace ,Marketplace,Leading or trailing whitespace
+470,ORD20220,Sales_Channel, Marketplace ,Marketplace,Leading or trailing whitespace
+4,ORD20059,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+7,ORD20233,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+14,ORD20506,Payment_Method,MOBILE BANKING,Mobile Banking,Inconsistent capitalization
+21,ORD20556,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+24,ORD20584,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+27,ORD20535,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+30,ORD20181,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+38,ORD20440,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+43,ORD20115,Payment_Method,card ,card,Leading or trailing whitespace
+43,ORD20115,Payment_Method,card ,Card,Inconsistent capitalization
+46,ORD20034,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+47,ORD20452,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+50,ORD20237,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+53,ORD20453,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+54,ORD20505,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+56,ORD20593,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+64,ORD20397,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+65,ORD20034,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+68,ORD20485,Payment_Method,cash on delivery,Cash On Delivery,Inconsistent capitalization
+69,ORD20398,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+70,ORD20387,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+73,ORD20566,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+74,ORD20650,Payment_Method,MOBILE BANKING,Mobile Banking,Inconsistent capitalization
+75,ORD20170,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+76,ORD20108,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+79,ORD20192,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+80,ORD20466,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+87,ORD20567,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+89,ORD20356,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+94,ORD20057,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+97,ORD20497,Payment_Method,card ,card,Leading or trailing whitespace
+97,ORD20497,Payment_Method,card ,Card,Inconsistent capitalization
+108,ORD20248,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+109,ORD20203,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+110,ORD20053,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+114,ORD20123,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+117,ORD20484,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+119,ORD20189,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+131,ORD20095,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+132,ORD20028,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+137,ORD20349,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+141,ORD20251,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+146,ORD20463,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+149,ORD20341,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+151,ORD20591,Payment_Method,cash on delivery,Cash On Delivery,Inconsistent capitalization
+154,ORD20454,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+159,ORD20522,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+160,ORD20351,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+163,ORD20036,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+170,ORD20384,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+171,ORD20275,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+174,ORD20471,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+182,ORD20627,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+184,ORD20339,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+187,ORD20154,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+192,ORD20261,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+193,ORD20286,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+200,ORD20492,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+208,ORD20551,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+210,ORD20174,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+212,ORD20530,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+220,ORD20363,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+221,ORD20482,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+227,ORD20127,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+229,ORD20420,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+230,ORD20239,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+233,ORD20184,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+235,ORD20182,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+237,ORD20544,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+239,ORD20472,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+250,ORD20227,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+259,ORD20443,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+268,ORD20648,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+270,ORD20068,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+271,ORD20368,Payment_Method,cod,Cod,Inconsistent capitalization
+273,ORD20550,Payment_Method,cod,Cod,Inconsistent capitalization
+275,ORD20344,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+276,ORD20103,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+283,ORD20306,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+286,ORD20094,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+289,ORD20400,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+290,ORD20131,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+291,ORD20215,Payment_Method,cash on delivery,Cash On Delivery,Inconsistent capitalization
+293,ORD20096,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+295,ORD20348,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+296,ORD20633,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+301,ORD20039,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+302,ORD20518,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+303,ORD20499,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+315,ORD20114,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+325,ORD20298,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+326,ORD20572,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+328,ORD20337,Payment_Method,card ,card,Leading or trailing whitespace
+328,ORD20337,Payment_Method,card ,Card,Inconsistent capitalization
+330,ORD20168,Payment_Method,cod,Cod,Inconsistent capitalization
+331,ORD20200,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+335,ORD20143,Payment_Method,card ,card,Leading or trailing whitespace
+335,ORD20143,Payment_Method,card ,Card,Inconsistent capitalization
+336,ORD20222,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+342,ORD20004,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+348,ORD20619,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+354,ORD20583,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+358,ORD20046,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+362,ORD20104,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+367,ORD20520,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+370,ORD20433,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+372,ORD20649,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+377,ORD20553,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+386,ORD20588,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+401,ORD20288,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+408,ORD20172,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+410,ORD20589,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+411,ORD20138,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+419,ORD20426,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+423,ORD20219,Payment_Method,MOBILE BANKING,Mobile Banking,Inconsistent capitalization
+424,ORD20016,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+427,ORD20375,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+430,ORD20101,Payment_Method,MOBILE BANKING,Mobile Banking,Inconsistent capitalization
+431,ORD20413,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+433,ORD20329,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+447,ORD20610,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+449,ORD20047,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+455,ORD20024,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+457,ORD20048,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+459,ORD20305,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+466,ORD20414,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+469,ORD20338,Payment_Method,cod,Cod,Inconsistent capitalization
+470,ORD20220,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+479,ORD20536,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+502,ORD20354,Payment_Method,MOBILE BANKING,Mobile Banking,Inconsistent capitalization
+503,ORD20246,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+504,ORD20276,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+508,ORD20331,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+513,ORD20118,Payment_Method,card ,card,Leading or trailing whitespace
+513,ORD20118,Payment_Method,card ,Card,Inconsistent capitalization
+515,ORD20153,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+519,ORD20361,Payment_Method,cash on delivery,Cash On Delivery,Inconsistent capitalization
+521,ORD20023,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+531,ORD20303,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+539,ORD20545,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+541,ORD20618,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+548,ORD20457,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+553,ORD20581,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+554,ORD20310,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+561,ORD20467,Payment_Method,card ,card,Leading or trailing whitespace
+561,ORD20467,Payment_Method,card ,Card,Inconsistent capitalization
+564,ORD20364,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+565,ORD20254,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+567,ORD20405,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+579,ORD20207,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+580,ORD20579,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+584,ORD20041,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+586,ORD20225,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+588,ORD20179,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+593,ORD20292,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+602,ORD20132,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+607,ORD20022,Payment_Method,cash on delivery,Cash On Delivery,Inconsistent capitalization
+610,ORD20142,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+612,ORD20478,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+614,ORD20229,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+623,ORD20027,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+626,ORD20436,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+635,ORD20390,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+637,ORD20434,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+643,ORD20263,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+644,ORD20644,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+645,ORD20483,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+647,ORD20018,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+648,ORD20469,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+651,ORD20032,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+652,ORD20279,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+657,ORD20242,Payment_Method,Cash on Delivery,Cash On Delivery,Inconsistent capitalization
+658,ORD20624,Payment_Method,bank transfer,Bank Transfer,Inconsistent capitalization
+29,ORD20202,Order_Status,cancel,Cancel,Inconsistent capitalization
+43,ORD20115,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization
+62,ORD20140,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization
+77,ORD20596,Order_Status,return,Return,Inconsistent capitalization
+97,ORD20497,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+97,ORD20497,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+134,ORD20136,Order_Status,delivered,Delivered,Inconsistent capitalization
+167,ORD20468,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+167,ORD20468,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+190,ORD20590,Order_Status,in transit,In Transit,Inconsistent capitalization
+192,ORD20261,Order_Status,cancel,Cancel,Inconsistent capitalization
+202,ORD20334,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+202,ORD20334,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+305,ORD20476,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization
+306,ORD20052,Order_Status,return,Return,Inconsistent capitalization
+331,ORD20200,Order_Status,return,Return,Inconsistent capitalization
+338,ORD20366,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+338,ORD20366,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+365,ORD20369,Order_Status,delivered,Delivered,Inconsistent capitalization
+399,ORD20382,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization
+409,ORD20586,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+409,ORD20586,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+413,ORD20173,Order_Status,delivered,Delivered,Inconsistent capitalization
+436,ORD20295,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+436,ORD20295,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+437,ORD20377,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+437,ORD20377,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+458,ORD20302,Order_Status,cancel,Cancel,Inconsistent capitalization
+501,ORD20362,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization
+528,ORD20374,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+528,ORD20374,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+563,ORD20006,Order_Status,cancel,Cancel,Inconsistent capitalization
+578,ORD20280,Order_Status,return,Return,Inconsistent capitalization
+583,ORD20036,Order_Status,cancel,Cancel,Inconsistent capitalization
+590,ORD20523,Order_Status,in transit,In Transit,Inconsistent capitalization
+597,ORD20558,Order_Status,delivered,Delivered,Inconsistent capitalization
+605,ORD20146,Order_Status,delivered,Delivered,Inconsistent capitalization
+635,ORD20390,Order_Status,DELIVERED ,DELIVERED,Leading or trailing whitespace
+635,ORD20390,Order_Status,DELIVERED ,Delivered,Inconsistent capitalization
+643,ORD20263,Order_Status,cancel,Cancel,Inconsistent capitalization
+645,ORD20483,Order_Status,return,Return,Inconsistent capitalization
+648,ORD20469,Order_Status,unknown-status,Unknown-Status,Inconsistent capitalization

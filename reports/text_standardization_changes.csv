@@ -1,0 +1,266 @@
+﻿Dataset_Row,Order_ID,Column,Original_Value,Standardized_Value,Action
+15,ORD20311,Customer_Name,Customer 0094  ,Customer 0094,Whitespace removed
+34,ORD20214,Customer_Name,Customer 0200  ,Customer 0200,Whitespace removed
+58,ORD20514,Customer_Name,Customer 0213  ,Customer 0213,Whitespace removed
+105,ORD20054,Customer_Name,Customer 0038  ,Customer 0038,Whitespace removed
+124,ORD20510,Customer_Name,Customer 0132  ,Customer 0132,Whitespace removed
+151,ORD20591,Customer_Name,Customer 0103  ,Customer 0103,Whitespace removed
+161,ORD20013,Customer_Name,Customer 0152  ,Customer 0152,Whitespace removed
+165,ORD20614,Customer_Name,Customer 0028  ,Customer 0028,Whitespace removed
+241,ORD20456,Customer_Name,Customer 0050  ,Customer 0050,Whitespace removed
+263,ORD20372,Customer_Name,Customer 0018  ,Customer 0018,Whitespace removed
+309,ORD20134,Customer_Name,Customer 0181  ,Customer 0181,Whitespace removed
+418,ORD20201,Customer_Name,Customer 0159  ,Customer 0159,Whitespace removed
+435,ORD20528,Customer_Name,Customer 0045  ,Customer 0045,Whitespace removed
+450,ORD20557,Customer_Name,Customer 0058  ,Customer 0058,Whitespace removed
+451,ORD20555,Customer_Name,Customer 0019  ,Customer 0019,Whitespace removed
+483,ORD20141,Customer_Name,Customer 0046  ,Customer 0046,Whitespace removed
+501,ORD20362,Customer_Name,Customer 0175  ,Customer 0175,Whitespace removed
+505,ORD20435,Customer_Name,Customer 0047  ,Customer 0047,Whitespace removed
+579,ORD20207,Customer_Name,Customer 0173  ,Customer 0173,Whitespace removed
+7,ORD20233,Product,KEYBOARD,Keyboard,Value standardized
+12,ORD20287,Product,DESK ORGANIZER,Desk Organizer,Value standardized
+50,ORD20237,Product,DESK ORGANIZER,Desk Organizer,Value standardized
+53,ORD20453,Product,POWER BANK,Power Bank,Value standardized
+60,ORD20613,Product,BALLPOINT PEN PACK,Ballpoint Pen Pack,Value standardized
+72,ORD20049,Product,NOTEBOOK A5,Notebook A5,Value standardized
+104,ORD20161,Product,DESK ORGANIZER,Desk Organizer,Value standardized
+177,ORD20035,Product,USB-C CABLE,USB-C Cable,Value standardized
+186,ORD20210,Product,WIRELESS MOUSE,Wireless Mouse,Value standardized
+245,ORD20639,Product,PHONE HOLDER,Phone Holder,Value standardized
+314,ORD20574,Product,BALLPOINT PEN PACK,Ballpoint Pen Pack,Value standardized
+423,ORD20219,Product,TRAVEL MUG,Travel Mug,Value standardized
+445,ORD20156,Product,LAPTOP STAND,Laptop Stand,Value standardized
+479,ORD20536,Product,WATER BOTTLE,Water Bottle,Value standardized
+480,ORD20307,Product,LED DESK LAMP,LED Desk Lamp,Value standardized
+494,ORD20070,Product,WATER BOTTLE,Water Bottle,Value standardized
+503,ORD20246,Product,POWER BANK,Power Bank,Value standardized
+533,ORD20084,Product,BALLPOINT PEN PACK,Ballpoint Pen Pack,Value standardized
+553,ORD20581,Product,LAPTOP STAND,Laptop Stand,Value standardized
+563,ORD20006,Product,TRAVEL MUG,Travel Mug,Value standardized
+564,ORD20364,Product,LED DESK LAMP,LED Desk Lamp,Value standardized
+567,ORD20405,Product,TRAVEL MUG,Travel Mug,Value standardized
+583,ORD20036,Product,TRAVEL MUG,Travel Mug,Value standardized
+160,ORD20351,Category,electronics ,electronics,Whitespace removed
+160,ORD20351,Category,electronics ,Electronics,Value standardized
+196,ORD20289,Category,lifestyle ,lifestyle,Whitespace removed
+196,ORD20289,Category,lifestyle ,Lifestyle,Value standardized
+254,ORD20232,Category,office ,office,Whitespace removed
+254,ORD20232,Category,office ,Office,Value standardized
+273,ORD20550,Category,lifestyle ,lifestyle,Whitespace removed
+273,ORD20550,Category,lifestyle ,Lifestyle,Value standardized
+281,ORD20109,Category,electronics ,electronics,Whitespace removed
+281,ORD20109,Category,electronics ,Electronics,Value standardized
+306,ORD20052,Category,office ,office,Whitespace removed
+306,ORD20052,Category,office ,Office,Value standardized
+320,ORD20449,Category,lifestyle ,lifestyle,Whitespace removed
+320,ORD20449,Category,lifestyle ,Lifestyle,Value standardized
+366,ORD20268,Category,lifestyle ,lifestyle,Whitespace removed
+366,ORD20268,Category,lifestyle ,Lifestyle,Value standardized
+370,ORD20433,Category,electronics ,electronics,Whitespace removed
+370,ORD20433,Category,electronics ,Electronics,Value standardized
+391,ORD20033,Category,lifestyle ,lifestyle,Whitespace removed
+391,ORD20033,Category,lifestyle ,Lifestyle,Value standardized
+402,ORD20395,Category,electronics ,electronics,Whitespace removed
+402,ORD20395,Category,electronics ,Electronics,Value standardized
+487,ORD20419,Category,stationery ,stationery,Whitespace removed
+487,ORD20419,Category,stationery ,Stationery,Value standardized
+522,ORD20350,Category,lifestyle ,lifestyle,Whitespace removed
+522,ORD20350,Category,lifestyle ,Lifestyle,Value standardized
+559,ORD20221,Category,electronics ,electronics,Whitespace removed
+559,ORD20221,Category,electronics ,Electronics,Value standardized
+567,ORD20405,Category,lifestyle ,lifestyle,Whitespace removed
+567,ORD20405,Category,lifestyle ,Lifestyle,Value standardized
+569,ORD20487,Category,electronics ,electronics,Whitespace removed
+569,ORD20487,Category,electronics ,Electronics,Value standardized
+592,ORD20537,Category,lifestyle ,lifestyle,Whitespace removed
+592,ORD20537,Category,lifestyle ,Lifestyle,Value standardized
+625,ORD20642,Category,electronics ,electronics,Whitespace removed
+625,ORD20642,Category,electronics ,Electronics,Value standardized
+626,ORD20436,Category,electronics ,electronics,Whitespace removed
+626,ORD20436,Category,electronics ,Electronics,Value standardized
+634,ORD20003,Category,lifestyle ,lifestyle,Whitespace removed
+634,ORD20003,Category,lifestyle ,Lifestyle,Value standardized
+646,ORD20042,Category,electronics ,electronics,Whitespace removed
+646,ORD20042,Category,electronics ,Electronics,Value standardized
+23,ORD20519,Unit_Price_USD, 24.00 ,24.00,Whitespace removed
+46,ORD20034,Unit_Price_USD, 9.44 ,9.44,Whitespace removed
+55,ORD20646,Unit_Price_USD, 9.44 ,9.44,Whitespace removed
+99,ORD20563,Unit_Price_USD, 22.80 ,22.80,Whitespace removed
+140,ORD20353,Unit_Price_USD, 26.50 ,26.50,Whitespace removed
+167,ORD20468,Unit_Price_USD, 33.60 ,33.60,Whitespace removed
+175,ORD20562,Unit_Price_USD, 25.20 ,25.20,Whitespace removed
+223,ORD20539,Unit_Price_USD, 25.17 ,25.17,Whitespace removed
+290,ORD20131,Unit_Price_USD, 8.99 ,8.99,Whitespace removed
+342,ORD20004,Unit_Price_USD, 9.44 ,9.44,Whitespace removed
+364,ORD20322,Unit_Price_USD, 15.75 ,15.75,Whitespace removed
+414,ORD20218,Unit_Price_USD, 18.50 ,18.50,Whitespace removed
+578,ORD20280,Unit_Price_USD, 6.75 ,6.75,Whitespace removed
+600,ORD20318,Unit_Price_USD, 15.75 ,15.75,Whitespace removed
+55,ORD20646,Order_Total_USD, 26.90 ,26.90,Whitespace removed
+146,ORD20463,Order_Total_USD, 58.29 ,58.29,Whitespace removed
+232,ORD20460,Order_Total_USD, 55.50 ,55.50,Whitespace removed
+295,ORD20348,Order_Total_USD, 13.50 ,13.50,Whitespace removed
+299,ORD20124,Order_Total_USD, 84.80 ,84.80,Whitespace removed
+547,ORD20171,Order_Total_USD, 29.99 ,29.99,Whitespace removed
+623,ORD20027,Order_Total_USD, 14.18 ,14.18,Whitespace removed
+652,ORD20279,Order_Total_USD, 15.28 ,15.28,Whitespace removed
+653,ORD20314,Order_Total_USD, 85.50 ,85.50,Whitespace removed
+20,ORD20594,City, rangpur ,rangpur,Whitespace removed
+20,ORD20594,City, rangpur ,Rangpur,Value standardized
+29,ORD20202,City, chattogram ,chattogram,Whitespace removed
+29,ORD20202,City, chattogram ,Chattogram,Value standardized
+69,ORD20398,City, chattogram ,chattogram,Whitespace removed
+69,ORD20398,City, chattogram ,Chattogram,Value standardized
+97,ORD20497,City, sylhet ,sylhet,Whitespace removed
+97,ORD20497,City, sylhet ,Sylhet,Value standardized
+128,ORD20265,City, khulna ,khulna,Whitespace removed
+128,ORD20265,City, khulna ,Khulna,Value standardized
+143,ORD20312,City, rajshahi ,rajshahi,Whitespace removed
+143,ORD20312,City, rajshahi ,Rajshahi,Value standardized
+184,ORD20339,City, dhaka ,dhaka,Whitespace removed
+184,ORD20339,City, dhaka ,Dhaka,Value standardized
+194,ORD20020,City, dhaka ,dhaka,Whitespace removed
+194,ORD20020,City, dhaka ,Dhaka,Value standardized
+229,ORD20420,City, rangpur ,rangpur,Whitespace removed
+229,ORD20420,City, rangpur ,Rangpur,Value standardized
+250,ORD20227,City, khulna ,khulna,Whitespace removed
+250,ORD20227,City, khulna ,Khulna,Value standardized
+254,ORD20232,City, rajshahi ,rajshahi,Whitespace removed
+254,ORD20232,City, rajshahi ,Rajshahi,Value standardized
+269,ORD20252,City, dhaka ,dhaka,Whitespace removed
+269,ORD20252,City, dhaka ,Dhaka,Value standardized
+283,ORD20306,City, rajshahi ,rajshahi,Whitespace removed
+283,ORD20306,City, rajshahi ,Rajshahi,Value standardized
+333,ORD20160,City, barishal ,barishal,Whitespace removed
+333,ORD20160,City, barishal ,Barishal,Value standardized
+338,ORD20366,City, rajshahi ,rajshahi,Whitespace removed
+338,ORD20366,City, rajshahi ,Rajshahi,Value standardized
+343,ORD20604,City, chattogram ,chattogram,Whitespace removed
+343,ORD20604,City, chattogram ,Chattogram,Value standardized
+406,ORD20409,City, cumilla ,cumilla,Whitespace removed
+406,ORD20409,City, cumilla ,Cumilla,Value standardized
+416,ORD20428,City, sylhet ,sylhet,Whitespace removed
+416,ORD20428,City, sylhet ,Sylhet,Value standardized
+489,ORD20548,City, barishal ,barishal,Whitespace removed
+489,ORD20548,City, barishal ,Barishal,Value standardized
+516,ORD20568,City, barishal ,barishal,Whitespace removed
+516,ORD20568,City, barishal ,Barishal,Value standardized
+526,ORD20086,City, sylhet ,sylhet,Whitespace removed
+526,ORD20086,City, sylhet ,Sylhet,Value standardized
+534,ORD20128,City, chattogram ,chattogram,Whitespace removed
+534,ORD20128,City, chattogram ,Chattogram,Value standardized
+546,ORD20231,City, khulna ,khulna,Whitespace removed
+546,ORD20231,City, khulna ,Khulna,Value standardized
+578,ORD20280,City, sylhet ,sylhet,Whitespace removed
+578,ORD20280,City, sylhet ,Sylhet,Value standardized
+593,ORD20292,City, cumilla ,cumilla,Whitespace removed
+593,ORD20292,City, cumilla ,Cumilla,Value standardized
+600,ORD20318,City, dhaka ,dhaka,Whitespace removed
+600,ORD20318,City, dhaka ,Dhaka,Value standardized
+619,ORD20178,City, cumilla ,cumilla,Whitespace removed
+619,ORD20178,City, cumilla ,Cumilla,Value standardized
+652,ORD20279,City, rajshahi ,rajshahi,Whitespace removed
+652,ORD20279,City, rajshahi ,Rajshahi,Value standardized
+31,ORD20278,Sales_Channel,WEB SITE,Website,Value standardized
+33,ORD20393,Sales_Channel,website,Website,Value standardized
+41,ORD20079,Sales_Channel,website,Website,Value standardized
+42,ORD20543,Sales_Channel,WEB SITE,Website,Value standardized
+50,ORD20237,Sales_Channel, Marketplace ,Marketplace,Whitespace removed
+53,ORD20453,Sales_Channel,FACEBOOK,Facebook,Value standardized
+78,ORD20197,Sales_Channel,WEB SITE,Website,Value standardized
+105,ORD20054,Sales_Channel,FACEBOOK,Facebook,Value standardized
+155,ORD20500,Sales_Channel,website,Website,Value standardized
+203,ORD20640,Sales_Channel,FACEBOOK,Facebook,Value standardized
+264,ORD20061,Sales_Channel,WEB SITE,Website,Value standardized
+277,ORD20226,Sales_Channel,FACEBOOK,Facebook,Value standardized
+290,ORD20131,Sales_Channel,mobile app,Mobile App,Value standardized
+316,ORD20017,Sales_Channel,website,Website,Value standardized
+318,ORD20479,Sales_Channel, Marketplace ,Marketplace,Whitespace removed
+330,ORD20168,Sales_Channel, Marketplace ,Marketplace,Whitespace removed
+353,ORD20317,Sales_Channel,mobile app,Mobile App,Value standardized
+357,ORD20373,Sales_Channel,website,Website,Value standardized
+369,ORD20486,Sales_Channel,mobile app,Mobile App,Value standardized
+382,ORD20532,Sales_Channel,FACEBOOK,Facebook,Value standardized
+392,ORD20119,Sales_Channel, Marketplace ,Marketplace,Whitespace removed
+399,ORD20382,Sales_Channel,website,Website,Value standardized
+470,ORD20220,Sales_Channel, Marketplace ,Marketplace,Whitespace removed
+486,ORD20253,Sales_Channel,WEB SITE,Website,Value standardized
+488,ORD20164,Sales_Channel,mobile app,Mobile App,Value standardized
+524,ORD20313,Sales_Channel,WEB SITE,Website,Value standardized
+566,ORD20282,Sales_Channel,WEB SITE,Website,Value standardized
+611,ORD20540,Sales_Channel,WEB SITE,Website,Value standardized
+619,ORD20178,Sales_Channel,mobile app,Mobile App,Value standardized
+14,ORD20506,Payment_Method,MOBILE BANKING,Mobile Banking,Value standardized
+43,ORD20115,Payment_Method,card ,card,Whitespace removed
+43,ORD20115,Payment_Method,card ,Card,Value standardized
+68,ORD20485,Payment_Method,cash on delivery,Cash on Delivery,Value standardized
+73,ORD20566,Payment_Method,bank transfer,Bank Transfer,Value standardized
+74,ORD20650,Payment_Method,MOBILE BANKING,Mobile Banking,Value standardized
+97,ORD20497,Payment_Method,card ,card,Whitespace removed
+97,ORD20497,Payment_Method,card ,Card,Value standardized
+151,ORD20591,Payment_Method,cash on delivery,Cash on Delivery,Value standardized
+192,ORD20261,Payment_Method,bank transfer,Bank Transfer,Value standardized
+239,ORD20472,Payment_Method,bank transfer,Bank Transfer,Value standardized
+271,ORD20368,Payment_Method,cod,Cash on Delivery,Value standardized
+273,ORD20550,Payment_Method,cod,Cash on Delivery,Value standardized
+291,ORD20215,Payment_Method,cash on delivery,Cash on Delivery,Value standardized
+328,ORD20337,Payment_Method,card ,card,Whitespace removed
+328,ORD20337,Payment_Method,card ,Card,Value standardized
+330,ORD20168,Payment_Method,cod,Cash on Delivery,Value standardized
+335,ORD20143,Payment_Method,card ,card,Whitespace removed
+335,ORD20143,Payment_Method,card ,Card,Value standardized
+411,ORD20138,Payment_Method,bank transfer,Bank Transfer,Value standardized
+423,ORD20219,Payment_Method,MOBILE BANKING,Mobile Banking,Value standardized
+430,ORD20101,Payment_Method,MOBILE BANKING,Mobile Banking,Value standardized
+469,ORD20338,Payment_Method,cod,Cash on Delivery,Value standardized
+470,ORD20220,Payment_Method,bank transfer,Bank Transfer,Value standardized
+502,ORD20354,Payment_Method,MOBILE BANKING,Mobile Banking,Value standardized
+513,ORD20118,Payment_Method,card ,card,Whitespace removed
+513,ORD20118,Payment_Method,card ,Card,Value standardized
+519,ORD20361,Payment_Method,cash on delivery,Cash on Delivery,Value standardized
+539,ORD20545,Payment_Method,bank transfer,Bank Transfer,Value standardized
+561,ORD20467,Payment_Method,card ,card,Whitespace removed
+561,ORD20467,Payment_Method,card ,Card,Value standardized
+607,ORD20022,Payment_Method,cash on delivery,Cash on Delivery,Value standardized
+652,ORD20279,Payment_Method,bank transfer,Bank Transfer,Value standardized
+658,ORD20624,Payment_Method,bank transfer,Bank Transfer,Value standardized
+29,ORD20202,Order_Status,cancel,Cancelled,Value standardized
+77,ORD20596,Order_Status,return,Returned,Value standardized
+97,ORD20497,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+97,ORD20497,Order_Status,DELIVERED ,Delivered,Value standardized
+134,ORD20136,Order_Status,delivered,Delivered,Value standardized
+167,ORD20468,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+167,ORD20468,Order_Status,DELIVERED ,Delivered,Value standardized
+190,ORD20590,Order_Status,in transit,In Transit,Value standardized
+192,ORD20261,Order_Status,cancel,Cancelled,Value standardized
+202,ORD20334,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+202,ORD20334,Order_Status,DELIVERED ,Delivered,Value standardized
+306,ORD20052,Order_Status,return,Returned,Value standardized
+331,ORD20200,Order_Status,return,Returned,Value standardized
+338,ORD20366,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+338,ORD20366,Order_Status,DELIVERED ,Delivered,Value standardized
+365,ORD20369,Order_Status,delivered,Delivered,Value standardized
+409,ORD20586,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+409,ORD20586,Order_Status,DELIVERED ,Delivered,Value standardized
+413,ORD20173,Order_Status,delivered,Delivered,Value standardized
+436,ORD20295,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+436,ORD20295,Order_Status,DELIVERED ,Delivered,Value standardized
+437,ORD20377,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+437,ORD20377,Order_Status,DELIVERED ,Delivered,Value standardized
+458,ORD20302,Order_Status,cancel,Cancelled,Value standardized
+528,ORD20374,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+528,ORD20374,Order_Status,DELIVERED ,Delivered,Value standardized
+563,ORD20006,Order_Status,cancel,Cancelled,Value standardized
+578,ORD20280,Order_Status,return,Returned,Value standardized
+583,ORD20036,Order_Status,cancel,Cancelled,Value standardized
+590,ORD20523,Order_Status,in transit,In Transit,Value standardized
+597,ORD20558,Order_Status,delivered,Delivered,Value standardized
+605,ORD20146,Order_Status,delivered,Delivered,Value standardized
+635,ORD20390,Order_Status,DELIVERED ,DELIVERED,Whitespace removed
+635,ORD20390,Order_Status,DELIVERED ,Delivered,Value standardized
+643,ORD20263,Order_Status,cancel,Cancelled,Value standardized
+645,ORD20483,Order_Status,return,Returned,Value standardized
+350,ORD20333,Shipping_Cost_USD, 1.50 ,1.50,Whitespace removed
+421,ORD20326,Shipping_Cost_USD, 0.00 ,0.00,Whitespace removed
+490,ORD20559,Shipping_Cost_USD, 4.50 ,4.50,Whitespace removed

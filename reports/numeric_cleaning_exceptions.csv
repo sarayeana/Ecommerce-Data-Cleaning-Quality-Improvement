@@ -1,0 +1,49 @@
+﻿Dataset_Row,Order_ID,Column,Original_Value,Issue,Action
+32,ORD20355,Unit_Price_USD,$4.73,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+42,ORD20543,Unit_Price_USD,$17.25,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+147,ORD20092,Unit_Price_USD,$19.43,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+273,ORD20550,Unit_Price_USD,$15.75,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+289,ORD20400,Unit_Price_USD,$24.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+362,ORD20104,Unit_Price_USD,$9.44,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+425,ORD20538,Unit_Price_USD,$32.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+430,ORD20101,Unit_Price_USD,$17.25,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+443,ORD20117,Unit_Price_USD,$12.11,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+456,ORD20561,Unit_Price_USD,$12.11,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+477,ORD20638,Unit_Price_USD,free,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+497,ORD20564,Unit_Price_USD,$18.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+523,ORD20597,Unit_Price_USD,$24.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+374,ORD20421,Discount_Rate,-10%,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+460,ORD20629,Discount_Rate,150%,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+472,ORD20512,Discount_Rate,-10%,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+6,ORD20152,Shipping_Cost_USD,$2.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+37,ORD20345,Shipping_Cost_USD,$0.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+45,ORD20625,Shipping_Cost_USD,$1.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+63,ORD20147,Shipping_Cost_USD,$4.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+94,ORD20057,Shipping_Cost_USD,$1.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+196,ORD20289,Shipping_Cost_USD,$4.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+266,ORD20621,Shipping_Cost_USD,$0.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+304,ORD20494,Shipping_Cost_USD,$4.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+439,ORD20359,Shipping_Cost_USD,free,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+442,ORD20296,Shipping_Cost_USD,free,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+508,ORD20331,Shipping_Cost_USD,$1.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+124,ORD20510,Order_Total_USD,$151.15,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+130,ORD20403,Order_Total_USD,$44.95,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+138,ORD20346,Order_Total_USD,$144.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+154,ORD20454,Order_Total_USD,$76.50,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+184,ORD20339,Order_Total_USD,$41.04,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+218,ORD20524,Order_Total_USD,$144.00,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+228,ORD20628,Order_Total_USD,$56.68,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+237,ORD20544,Order_Total_USD,$85.68,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+431,ORD20413,Order_Total_USD,$29.60,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+443,ORD20117,Order_Total_USD,$48.44,Invalid numeric value,Left blank in cleaned dataset; flagged for review
+461,ORD20388,Unit_Price_USD,-5,Negative unit price,Value retained; requires review
+530,ORD20406,Unit_Price_USD,-5,Negative unit price,Value retained; requires review
+165,ORD20614,Discount_Rate,-0.15,Discount outside 0 to 1,Value retained; requires review
+271,ORD20368,Discount_Rate,-0.15,Discount outside 0 to 1,Value retained; requires review
+350,ORD20333,Discount_Rate,-0.15,Discount outside 0 to 1,Value retained; requires review
+372,ORD20649,Shipping_Cost_USD,-2,Negative shipping cost,Value retained; requires review
+374,ORD20421,Quantity,0,Quantity must be greater than zero,Value retained; requires review
+462,ORD20089,Quantity,-3,Quantity must be greater than zero,Value retained; requires review
+470,ORD20220,Discount_Rate,-0.15,Discount outside 0 to 1,Value retained; requires review
+546,ORD20231,Discount_Rate,-0.15,Discount outside 0 to 1,Value retained; requires review
+621,ORD20623,Quantity,-3,Quantity must be greater than zero,Value retained; requires review

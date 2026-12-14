@@ -1,0 +1,31 @@
+﻿Dataset_Row,Order_ID,Original_Value,Cleaned_Value,Action
+29,ORD20202,"Feb 11, 2025",2025-02-11,Date standardized
+46,ORD20034,01-24-2025,2025-01-24,Date standardized
+69,ORD20398,02-25-2025,2025-02-25,Date standardized
+81,ORD20082,02-16-2025,2025-02-16,Date standardized
+94,ORD20057,"Jan 11, 2025",2025-01-11,Date standardized
+107,ORD20133,04-29-2025,2025-04-29,Date standardized
+130,ORD20403,"Apr 15, 2025",2025-04-15,Date standardized
+135,ORD20577,"Apr 10, 2025",2025-04-10,Date standardized
+136,ORD20347,"Jan 19, 2025",2025-01-19,Date standardized
+152,ORD20299,"Feb 08, 2025",2025-02-08,Date standardized
+158,ORD20007,28/04/2025,2025-04-28,Date standardized
+168,ORD20100,"Apr 22, 2025",2025-04-22,Date standardized
+179,ORD20019,"May 25, 2025",2025-05-25,Date standardized
+206,ORD20037,28/04/2025,2025-04-28,Date standardized
+235,ORD20182,"May 24, 2025",2025-05-24,Date standardized
+245,ORD20639,"Jan 05, 2025",2025-01-05,Date standardized
+274,ORD20615,"Jun 22, 2025",2025-06-22,Date standardized
+294,ORD20608,28/04/2025,2025-04-28,Date standardized
+333,ORD20160,27/06/2025,2025-06-27,Date standardized
+342,ORD20004,01-24-2025,2025-01-24,Date standardized
+344,ORD20352,"Jan 17, 2025",2025-01-17,Date standardized
+363,ORD20032,26/01/2025,2025-01-26,Date standardized
+365,ORD20369,"Jun 15, 2025",2025-06-15,Date standardized
+394,ORD20062,02-25-2025,2025-02-25,Date standardized
+410,ORD20589,"Jun 25, 2025",2025-06-25,Date standardized
+433,ORD20329,"May 03, 2025",2025-05-03,Date standardized
+486,ORD20253,"Mar 03, 2025",2025-03-03,Date standardized
+538,ORD20002,26/01/2025,2025-01-26,Date standardized
+551,ORD20056,"Jan 13, 2025",2025-01-13,Date standardized
+599,ORD20316,"Jan 10, 2025",2025-01-10,Date standardized

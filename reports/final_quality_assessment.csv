@@ -1,0 +1,11 @@
+﻿Metric,Original_Value,Final_Value,Result
+Original Records,672,657,Compared
+Number of Columns,18,18,Compared
+Exact Duplicate Rows,12,0,Reduced
+Missing Value Instances,161,214,Compared
+Repeated Order_ID Records,44,14,Reviewed and retained where necessary
+Records Removed,,15,Exact and reviewed duplicate removal
+Exact Duplicates Removed,,12,Completed
+Validation Issues,,176,Require review
+Distinct Validation Issue Types,,11,Identified
+Records with Validation Issues,,130,Require review
