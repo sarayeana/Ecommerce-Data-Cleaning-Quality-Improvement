@@ -1,0 +1,12 @@
+
+Order_ID,Record_Count,Classification,Decision,Reason
+ORD20031,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20032,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20033,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20034,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20035,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20036,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20037,2,Conflicting,Retain Both - Flag for Review,Different transactions with different customers and order details
+ORD20068,2,Partial Duplicate,Retain More Complete Record,One record has a missing customer name
+ORD20090,2,Partial Duplicate,Retain More Complete Record,One record has a missing email address
+ORD20197,2,Probable Duplicate,Retain More Complete Record,Same transaction details with a whitespace-only customer name in one record

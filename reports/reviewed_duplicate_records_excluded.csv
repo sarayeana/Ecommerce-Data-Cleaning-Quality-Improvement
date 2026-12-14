@@ -1,0 +1,4 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Email,Phone,Product,Category,Quantity,Unit_Price_USD,Discount_Rate,Order_Total_USD,City,Postal_Code,Sales_Channel,Payment_Method,Order_Status,Shipping_Cost_USD
+ORD20068,2025-05-26,CUST0205,Customer 0205,cust0205@example.com,+8801646167704,Laptop Stand,Office,6,24.0,0.2,115.2,Rajshahi,9109,Website,Cash on Delivery,Delivered,3.0
+ORD20090,03-08-2025,CUST0056,Customer 0056,cust0056@example.com,+8801361922318,Power Bank,Electronics,3,25.17,0.0,75.51,Chattogram,4749,Mobile App,Card,Shipped,4.5
+ORD20197,2025-01-06,CUST0190,   ,,+8801390356192,Water Bottle,Lifestyle,6,15.0,0.2,72.0,Rangpur,4782,WEB SITE,Bank Transfer,Shipped,0.0

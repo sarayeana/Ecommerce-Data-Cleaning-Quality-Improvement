@@ -1,0 +1,13 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Email,Phone,Product,Category,Quantity,Unit_Price_USD,Discount_Rate,Order_Total_USD,City,Postal_Code,Sales_Channel,Payment_Method,Order_Status,Shipping_Cost_USD
+ORD20340,2025-02-20,CUST0134,Customer 0134,cust0134@example.com,+8801987786253,Laptop Stand,Office,2,25.2,0.2,40.32,Cumilla,4532,Website,Mobile Banking,Processing,3.0
+ORD20019,"May 25, 2025",CUST0044,Customer 0044,cust0044@example.com,+8801413855002,USB-C Cable,Electronics,3,8.54,0.1,23.06,Dhaka,6836,Mobile App,Card,Returned,2.5
+ORD20625,2025-06-26,CUST0148,Customer 0148,cust0148@example.com,,Notebook A5,Stationery,4,3.09,0.0,12.36,Sylhet,4195,Marketplace,Bank Transfer,Returned,$1.50
+ORD20094,2025-01-01,CUST0190,Customer 0190,cust0190@example.com,+8801796064779,Notebook A5,Stationery,4,3.25,0.05,12.35,Rajshahi,4367,Facebook,Cash on Delivery,Shipped,0.0
+ORD20249,2025-05-28,CUST0066,Customer 0066,cust0066@example.com,+8801988185706,Power Bank,Electronics,5,27.83,0.05,132.19,Barishal,3487,Website,Mobile Banking,Shipped,2.5
+ORD20564,2025-01-28,CUST0049,Customer 0049,cust0049@example.com,+8801601734710,Wireless Mouse,Electronics,5,$18.50,0.05,87.88,Rajshahi,7930,Mobile App,Mobile Banking,Cancelled,3.0
+ORD20232,2025-03-04,CUST0008,Customer 0008,cust0008@example.com,+8801305381672,Desk Organizer,office ,1,12.75,0.15,10.84, rajshahi ,8000,Facebook,Mobile Banking,Delivered,4.5
+ORD20306,2025-02-18,CUST0037,Customer 0037,cust0037@example.com,+8801956477633,Notebook A5,Stationery,6,3.09,0.0,18.54, rajshahi ,1561,Website,Cash on Delivery,Returned,4.5
+ORD20092,2025-05-31,CUST0189,Customer 0189,cust0189@example.com,+8801325744388,Wireless Mouse,Electronics,2,$19.43,0.15,33.03,Khulna,7700,Facebook,Bank Transfer,Processing,0.0
+ORD20354,2025-04-21,CUST0101,Customer 0101,cust0101@example.com,+8801597459520,Wireless Mouse,Electronics,4,17.57,0.0,70.28,Rangpur,3051,Marketplace,MOBILE BANKING,Delivered,2.5
+ORD20558,2025-06-18,CUST0098,Customer 0098,cust0098@example.com,+8801958415230,Desk Organizer,Office,6,13.39,0.0,80.34,Khulna,8963,Facebook,Bank Transfer,delivered,2.5
+ORD20520,2025-04-01,CUST0122,Customer 0122,cust0122@example.com,+8801857966543,Notebook A5,Stationery,6,3.25,,16.57,Rajshahi,7979,Marketplace,Cash on Delivery,Shipped,3.0

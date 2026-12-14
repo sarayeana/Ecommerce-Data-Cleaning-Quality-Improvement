@@ -1,0 +1,21 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Email,Phone,Product,Category,Quantity,Unit_Price_USD,Discount_Rate,Order_Total_USD,City,Postal_Code,Sales_Channel,Payment_Method,Order_Status,Shipping_Cost_USD
+ORD20031,2025-01-31,CUST0141,Customer 0141,cust0141@example.com,+8801827104586,Desk Organizer,Office,5,13.39,0.15,56.91,Rangpur,4931,Website,Card,Delivered,2.5
+ORD20031,2025-04-10,CUST0075,Customer 0075,cust0075@example.com,+8801617067202,Water Bottle,Lifestyle,1,15.0,0.0,15.0,Khulna,6852,Mobile App,Bank Transfer,Processing,0.0
+ORD20032,26/01/2025,CUST0102,Customer 0102,,+8801570060143,Phone Holder,Accessories,4,6.75,,27.0,Cumilla,6843,Marketplace,Card,Shipped,0.0
+ORD20032,2025-06-05,CUST0133,Customer 0133,cust0133@example.com,+8801331689106,Ballpoint Pen Pack,Stationery,3,4.5,0.2,10.8,Rajshahi,6155,Mobile App,Cash on Delivery,Delivered,0.0
+ORD20033,2025-05-23,CUST0181,Customer 0181,cust0181@example.com,,Water Bottle,lifestyle ,4,15.0,0.2,48.0,Khulna,1405,Facebook,Mobile Banking,Cancelled,3.0
+ORD20033,2025-05-12,CUST0056,Customer 0056,cust0056@example.com,+8801871372476,LED Desk Lamp,Electronics,1,29.99,0.05,28.49,Rajshahi,5065,Mobile App,Card,Shipped,3.0
+ORD20034,2025-01-28,CUST0031,Customer 0031,cust0031@example.com,+8801673446404,Ballpoint Pen Pack,Stationery,3,4.5,0.2,10.8,Rangpur,9171,Website,Cash on Delivery,Shipped,
+ORD20034,01-24-2025,CUST0135,Customer 0135,cust0135@example.com,+8801577716265,USB-C Cable,Electronics,4, 9.44 ,0.1,33.98,,8851,Website,Cash on Delivery,Processing,0.0
+ORD20035,2025-05-30,CUST0068,Customer 0068,cust0068@example.com,+8801542717108,USB-C CABLE,Electronics,1,9.44,0.05,8.97,Rajshahi,6324,Other??,Mobile Banking,Shipped,3.0
+ORD20035,2025-05-14,CUST0037,Customer 0037,cust0037@example.com,+8801817665009,Power Bank,Electronics,5,27.83,0.1,125.23,Sylhet,2999,Marketplace,Bank Transfer,Returned,2.5
+ORD20036,2025-05-24,CUST0111,Customer 0111,cust0111@example.com,+8801517466370,TRAVEL MUG,Lifestyle,6,18.11,0.1,97.79,Khulna,5407,Website,Card,cancel,4.5
+ORD20036,2025-04-14,CUST0090,Customer 0090,cust0090@example.com,+8801675921770,Desk Organizer,Office,4,12.75,0.2,40.80 USD,,7252,Mobile App,Cash on Delivery,Cancelled,4.5
+ORD20037,28/04/2025,CUST0125,Customer 0125,cust0125@example.com,+8801801068181,LED Desk Lamp,Electronics,2,29.99,0.2,47.98,Rangpur,8114,Website,Mobile Banking,Shipped,3.0
+ORD20037,2025-06-18,CUST0082,Customer 0082,cust0082@example.com,880-INVALID,Ballpoint Pen Pack,Stationery,3,4.5,0.0,13.5,Rangpur,5319,Mobile App,Mobile Banking,Processing,2.5
+ORD20068,2025-05-26,CUST0205,   ,cust0205@example.com,+8801646167704,Laptop Stand,Office,6,24.0,0.2,115.2,Rajshahi,9109,Website,Cash on Delivery,Delivered,3.0
+ORD20068,2025-05-26,CUST0205,Customer 0205,cust0205@example.com,+8801646167704,Laptop Stand,Office,6,24.0,0.2,115.2,Rajshahi,9109,Website,Cash on Delivery,Delivered,3.0
+ORD20090,03-08-2025,CUST0056,Customer 0056, ,+8801361922318,Power Bank,Electronics,3,25.17,0.0,75.51,Chattogram,4749,Mobile App,Card,Shipped,4.5
+ORD20090,03-08-2025,CUST0056,Customer 0056,cust0056@example.com,+8801361922318,Power Bank,Electronics,3,25.17,0.0,75.51,Chattogram,4749,Mobile App,Card,Shipped,4.5
+ORD20197,2025-01-06,CUST0190,Customer 0190, ,+8801390356192,Water Bottle,Lifestyle,6,15.0,0.2,72.0,Rangpur,4782,WEB SITE,Bank Transfer,Shipped,0.0
+ORD20197,2025-01-06,CUST0190,   ,,+8801390356192,Water Bottle,Lifestyle,6,15.0,0.2,72.0,Rangpur,4782,WEB SITE,Bank Transfer,Shipped,0.0

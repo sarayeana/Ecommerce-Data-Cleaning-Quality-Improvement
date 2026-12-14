@@ -1,0 +1,19 @@
+,count,unique,top,freq
+Order_ID,672,650,ORD20625,2
+Order_Date,672,216,2025-01-31,11
+Customer_ID,672,207,CUST0190,9
+Customer_Name,655,228,   ,12
+Email,648,208, ,10
+Phone,644,615,abc123,7
+Product,668,24,Water Bottle,64
+Category,672,9,Electronics,262
+Quantity,671,10,4,125
+Unit_Price_USD,672,68,3.25,36
+Discount_Rate,660,8,0.0,222
+Order_Total_USD,672,436,27.0,8
+City,655,16,Rangpur,103
+Postal_Code,659,612,00000,3
+Sales_Channel,672,10,Marketplace,162
+Payment_Method,660,9,Card,171
+Order_Status,672,11,Shipped,148
+Shipping_Cost_USD,662,17,0.0,152

@@ -1,0 +1,11 @@
+﻿Order_ID,Record_Count,Differing_Columns,Classification
+ORD20031,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Sales_Channel, Payment_Method, Order_Status, Shipping_Cost_USD",Requires Investigation
+ORD20032,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Sales_Channel, Payment_Method, Order_Status",Requires Investigation
+ORD20033,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Sales_Channel, Payment_Method, Order_Status",Requires Investigation
+ORD20034,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Order_Status, Shipping_Cost_USD",Requires Investigation
+ORD20035,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Sales_Channel, Payment_Method, Order_Status, Shipping_Cost_USD",Requires Investigation
+ORD20036,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, City, Postal_Code, Sales_Channel, Payment_Method, Order_Status",Requires Investigation
+ORD20037,2,"Order_Date, Customer_ID, Customer_Name, Email, Phone, Product, Category, Quantity, Unit_Price_USD, Discount_Rate, Order_Total_USD, Postal_Code, Sales_Channel, Order_Status, Shipping_Cost_USD",Requires Investigation
+ORD20068,2,Customer_Name,Requires Investigation
+ORD20090,2,Email,Requires Investigation
+ORD20197,2,"Customer_Name, Email",Requires Investigation
